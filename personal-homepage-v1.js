@@ -2,7 +2,7 @@ const copy = {
   zh: {
     title: 'Bob 鲍明杰 · 个人宇宙',
     'page.home': '首页', 'page.prev': '上一页', 'page.next': '下一页', 'page.announce': '当前页面',
-    'nav.about': '档案', 'nav.projects': '探索', 'nav.twin': '数字分身', 'nav.english': '英文课堂', 'nav.ai': 'AI 探索', 'nav.life': '生活坐标', 'nav.notes': '学习笔记', 'nav.contact': '联系',
+    'nav.about': '档案', 'nav.projects': '探索', 'nav.timeline': '时间线', 'nav.twin': '数字分身', 'nav.english': '英文课堂', 'nav.ai': 'AI 探索', 'nav.life': '生活坐标', 'nav.notes': '学习笔记', 'nav.contact': '联系',
     signal: '信号在线',
     'hero.tagline': '一名在全英文课堂里适应、提问，<br>并大步走向 AI 的大一新生。',
     'hero.action': '认识我', 'hero.scroll': '点击星球进入',
@@ -21,6 +21,9 @@ const copy = {
     'projects.intro': '只记录真实发生过的过程。完成的公开，进行中的先留在自己的工作台。',
     'projects.homeTitle': '个人宇宙', 'projects.homeDesc': '面向同学、老师与家人的个人主页。从一张静态名片出发，逐步加入真实档案、学习时间线、双语切换与数字分身。',
     'projects.homeFact': '反馈系统 · 移动端适配 · 本地问答', 'projects.homeStatus': 'V3 持续更新', 'projects.open': '查看项目档案',
+    'projects.gameTitle': '校园天赋小宇宙',
+    'projects.gameDesc': '一款可直接在浏览器游玩的像素校园游戏合集，包含 33 款课间、知识与反应力小游戏，支持每日挑战、难度选择、成就徽章和触屏操作。',
+    'projects.gameFact': '33 款玩法 · 每日挑战 · 桌面 / 触屏', 'projects.gameStatus': '已完成 · 开放游玩', 'projects.gamePlay': '立即游玩', 'projects.gameSource': '查看源码',
     'projects.notesTitle': 'AI 工具实践', 'projects.notesDesc': '记录我如何描述需求、测试结果和复盘失败，让“会使用工具”逐渐变成自己的判断力。', 'projects.notesStatus': '学习笔记持续积累',
     'projects.classTitle': '英文课堂复盘', 'projects.classDesc': '整理课堂里没听懂的术语、逻辑链和知识点，再借助 AI 翻译与解释完成第二次吸收。', 'projects.classStatus': '从跟不上到能复述',
     'timeline.title': '把学习留下来，<br>让成长有迹可循。', 'timeline.intro': '这里不等待“完美成果”，只记录真实的起点、行动和下一步。',
@@ -81,7 +84,7 @@ const copy = {
   en: {
     title: 'Bob Bao · Personal Universe',
     'page.home': 'Home', 'page.prev': 'Previous page', 'page.next': 'Next page', 'page.announce': 'Current page',
-    'nav.about': 'Profile', 'nav.projects': 'Exploration', 'nav.twin': 'Digital Twin', 'nav.english': 'English Class', 'nav.ai': 'AI Practice', 'nav.life': 'Life', 'nav.notes': 'Study Notes', 'nav.contact': 'Contact',
+    'nav.about': 'Profile', 'nav.projects': 'Exploration', 'nav.timeline': 'Timeline', 'nav.twin': 'Digital Twin', 'nav.english': 'English Class', 'nav.ai': 'AI Practice', 'nav.life': 'Life', 'nav.notes': 'Study Notes', 'nav.contact': 'Contact',
     signal: 'SIGNAL ONLINE',
     'hero.tagline': 'A freshman adapting, questioning and learning<br>in an English-medium program while embracing AI.',
     'hero.action': 'Meet Bob', 'hero.scroll': 'SELECT A PLANET',
@@ -100,6 +103,9 @@ const copy = {
     'projects.intro': 'Only real work is recorded here. Finished work is public; unfinished work stays on my own desk.',
     'projects.homeTitle': 'Personal Universe', 'projects.homeDesc': 'A personal site for classmates, teachers and family. It is growing from a static profile into a bilingual space with real context, a learning timeline and a digital twin.',
     'projects.homeFact': 'Feedback system · Responsive layout · Local Q&A', 'projects.homeStatus': 'V3 growing', 'projects.open': 'Open project archive',
+    'projects.gameTitle': 'Campus Talent Universe',
+    'projects.gameDesc': 'A playable pixel-art collection of 33 campus mini-games, with daily challenges, difficulty settings, achievement badges, and touch controls.',
+    'projects.gameFact': '33 games · Daily challenge · Desktop / touch', 'projects.gameStatus': 'Completed · Play online', 'projects.gamePlay': 'Play now', 'projects.gameSource': 'Source code',
     'projects.notesTitle': 'AI Tool Practice', 'projects.notesDesc': 'I record how I frame requests, test results and reflect on failures so that tool use gradually becomes personal judgment.', 'projects.notesStatus': 'Notes in progress',
     'projects.classTitle': 'English Class Review', 'projects.classDesc': 'I revisit unfamiliar terms, reasoning chains and concepts, then use AI translation and explanation for a second pass.', 'projects.classStatus': 'From missing it to retelling it',
     'timeline.title': 'Leave a trail of learning.<br>Make growth visible.', 'timeline.intro': 'This timeline does not wait for perfect results. It records honest starting points, actions and next steps.',
@@ -181,9 +187,9 @@ const questionBank = {
     keywords: ['目标', '大一', '想做到', 'goal', 'first year']
   },
   projects: {
-    zh: '目前公开的作品是这座“个人宇宙”：一个持续迭代的个人主页。AI 工具实践和英文课堂复盘会先以学习笔记的形式持续积累，未完成项目不公开。',
-    en: 'The public project here is Personal Universe, an evolving personal site. AI tool practice and English-class reviews are recorded as learning notes; unfinished projects remain private.',
-    keywords: ['作品', '项目', '做过什么', 'projects', 'work', 'built']
+    zh: '目前公开的作品包括持续迭代的“个人宇宙”和“校园天赋小宇宙”。后者是一款包含 33 款玩法、支持桌面和触屏的像素校园游戏合集，可以从主页的项目区域直接游玩。AI 工具实践和英文课堂复盘会以学习笔记的形式持续积累，未完成项目不公开。',
+    en: 'Public work includes Personal Universe and Campus Talent Universe, a playable pixel-art collection of 33 campus mini-games for desktop and touch. Open it from the project area. AI tool practice and English-class reviews remain learning notes; unfinished projects stay private.',
+    keywords: ['作品', '项目', '做过什么', '游戏', '天赋', 'projects', 'work', 'built', 'game', 'talent']
   },
   interests: {
     zh: '离开屏幕时，Bob 喜欢篮球、羽毛球和象棋。这些爱好分别让他保持行动、专注和判断。',
