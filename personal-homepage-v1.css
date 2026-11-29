@@ -962,6 +962,9 @@ body.dialog-open { overflow: hidden; }
   .project-links { width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .project-link { min-height: 44px; }
 }
+@media (max-width: 480px) {
+  .project-links { grid-template-columns: 1fr; }
+}
 @media (max-width: 350px) {
   .project-links { grid-template-columns: 1fr; }
   .game-caption { display: none; }
